@@ -142,7 +142,9 @@ Os saldos, ativos de exemplo, lançamentos e cotações das capturas são fictí
 - **Abas de investimento** exibem os gráficos de aporte e rendimento no fim da página. Rendimentos negativos têm cor própria e os valores aparecem ao passar o mouse. Em ETFs, a série de aportes mostra as remessas em reais.
 - **FIIs, ações e ETFs** têm cotação atual consultada a cada 5 minutos no [Yahoo Finance](https://finance.yahoo.com), sem conta nem chave. A [brapi](https://brapi.dev) e a [Finnhub](https://finnhub.io) ficam como reserva, se houver chaves em `dados/chaves.json`. Os valores dos ETFs aparecem também em reais, pelo dólar atual.
 - **ETFs e Cripto** consultam automaticamente o dólar comercial e o Bitcoin em reais a cada 30 segundos. Os painéis mostram o horário da fonte. As cotações usadas para avaliar a carteira são informadas na interface. [AwesomeAPI](https://docs.awesomeapi.com.br/api-de-moedas)
+- **Cada aba de classe** mostra, ao lado do aporte, do patrimônio e dos proventos, o **rendimento** da classe: patrimônio menos aporte, somando todos os ativos. Um destaque na cor da classe mostra o **rendimento com dividendos**: o rendimento somado aos proventos recebidos.
 - **Cartões** mostram os dados da posição. Use **+** para acrescentar um aporte e **…** para consultar o histórico.
+- **ETFs** abrem com os cartões em dólar. O botão **Ver em R$** converte os valores dos cartões pelo câmbio atual (USD/BRL) e volta para **Ver em US$**.
 - **Renda fixa** registra aportes e usa o saldo informado pelo usuário para avaliar o patrimônio.
 - **Tema Índigo e Âmbar** usa âmbar no Geral, azul glacial em renda fixa, lavanda em FIIs, coral em ações, jade em cripto e malva em ETFs.
 

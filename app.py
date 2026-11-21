@@ -337,6 +337,7 @@ class Janela(QMainWindow):
         self.cotacoes_ao_vivo = {}
         self.paineis_cotacao = {}
         self.falha_cotacao = False
+        self.etf_em_reais = False
         self.consultas_pendentes = 0
         self.atualizar_depois = False
         self.sinal = Sinal(self)
@@ -682,6 +683,7 @@ class Janela(QMainWindow):
         if classe in CLASSES_COM_METAS:
             linha.addWidget(botao("Dividendos", lambda: self.dividendos(classe)))
         if exterior:
+            linha.addWidget(botao("Ver em US$" if self.etf_em_reais else "Ver em R$", self.alternar_moeda_etf))
             linha.addWidget(botao("+ Remessa", lambda: self.aporte(classe)))
         corpo.addLayout(linha)
         if exterior:
@@ -690,7 +692,24 @@ class Janela(QMainWindow):
         elif classe == "Cripto":
             corpo.addWidget(self.painel_cotacao("BTCBRL", "Bitcoin · BTC/BRL"),
                             alignment=Qt.AlignmentFlag.AlignLeft)
-        corpo.addWidget(rotulo(f"Aportado {moeda(aporte)}    ·    Patrimônio {moeda(patrimonio)}    ·    Proventos {moeda(proventos)}", "secao"))
+        rendimento = patrimonio - aporte if patrimonio is not None else None
+        corpo.addWidget(rotulo(
+            f"Aportado {moeda(aporte)}    ·    Patrimônio {moeda(patrimonio)}    ·    "
+            f"Proventos {moeda(proventos)}    ·    Rendimento {moeda(rendimento)}", "secao"))
+        # Destaque separado: rendimento somado aos proventos, com a cor da classe para não se confundir com os demais valores.
+        com_proventos = rendimento + proventos if rendimento is not None and proventos is not None else None
+        destaque = QWidget(objectName="cartao")
+        caixa_destaque = QVBoxLayout(destaque)
+        caixa_destaque.setContentsMargins(16, 10, 16, 10)
+        caixa_destaque.setSpacing(2)
+        titulo_destaque = rotulo("Rendimento com dividendos")
+        titulo_destaque.setWordWrap(False)
+        caixa_destaque.addWidget(titulo_destaque)
+        valor_destaque = rotulo(moeda(com_proventos), "valor")
+        valor_destaque.setWordWrap(False)
+        valor_destaque.setStyleSheet(f"color: {cor};")
+        caixa_destaque.addWidget(valor_destaque)
+        corpo.addWidget(destaque, alignment=Qt.AlignmentFlag.AlignLeft)
 
         if classe in CLASSES_COM_METAS:
             graficos = QHBoxLayout()
@@ -723,7 +742,7 @@ class Janela(QMainWindow):
             corpo.addWidget(rotulo("Meus ativos", "secao"))
             grade = QGridLayout()
             for i, registro in enumerate(pos):
-                grade.addWidget(self.cartao_ativo(classe, registro), i // 3, i % 3,
+                grade.addWidget(self.cartao_ativo(classe, registro, exterior and self.etf_em_reais), i // 3, i % 3,
                                 Qt.AlignmentFlag.AlignHCenter | Qt.AlignmentFlag.AlignTop)
             for coluna in range(3):
                 grade.setColumnStretch(coluna, 1)
@@ -768,10 +787,20 @@ class Janela(QMainWindow):
 
         self.formulario("Alocação desejada · " + classe, list(campos.values()), gravar)
 
-    def cartao_ativo(self, classe, registro):
+    def alternar_moeda_etf(self):
+        self.etf_em_reais = not self.etf_em_reais
+        self.atualizar()
+
+    def cartao_ativo(self, classe, registro, em_reais=False):
         ativo, qtd, custo, preco = registro
-        simbolo = "US$" if classe == "ETFs" else "R$"
-        patrimonio = qtd * preco if preco is not None else None
+        # Em ETFs, os valores podem ser exibidos em reais pelo câmbio atual (USD/BRL).
+        cambio = parametro(self.banco, "USD/BRL", None) if em_reais else 1
+        simbolo = "US$" if classe == "ETFs" and not em_reais else "R$"
+
+        def converter(valor):
+            return valor * cambio if valor is not None and cambio is not None else None
+
+        patrimonio = converter(qtd * preco) if preco is not None else None
         cartao = QWidget(objectName="cartao")
         caixa = QVBoxLayout(cartao)
         caixa.setContentsMargins(12, 8, 12, 10)
@@ -797,9 +826,9 @@ class Janela(QMainWindow):
         grade.setVerticalSpacing(2)
         grade.setHorizontalSpacing(16)
         for legenda, valor in (
-            ("Quantidade", quantidade(qtd)), ("Preço médio", moeda(custo / qtd if qtd else None, simbolo)),
-            ("Preço atual", moeda(preco, simbolo)), ("Total aportado", moeda(custo, simbolo)),
-            ("Rendimento total", moeda(patrimonio - custo if patrimonio is not None else None, simbolo)),
+            ("Quantidade", quantidade(qtd)), ("Preço médio", moeda(converter(custo / qtd) if qtd else None, simbolo)),
+            ("Preço atual", moeda(converter(preco), simbolo)), ("Total aportado", moeda(converter(custo), simbolo)),
+            ("Rendimento total", moeda(patrimonio - converter(custo) if patrimonio is not None else None, simbolo)),
         ):
             dado = rotulo(valor, "dado")
             dado.setAlignment(Qt.AlignmentFlag.AlignRight | Qt.AlignmentFlag.AlignVCenter)
