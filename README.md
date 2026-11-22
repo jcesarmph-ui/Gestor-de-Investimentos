@@ -1,3 +1,13 @@
+<p align="center">
+  <b>🌐 Choose your language · Escolha o idioma</b><br/><br/>
+  <img src="https://img.shields.io/badge/✓_English-current-1F6FEB?style=for-the-badge" alt="English (current)"/>
+  <a href="README.pt-BR.md">
+    <img src="https://img.shields.io/badge/Português-clique_para_ler_→-2EA043?style=for-the-badge" alt="Ler em português"/>
+  </a>
+</p>
+
+---
+
 # Profits
 
 <p align="center">
@@ -15,169 +25,173 @@
   <img src="https://img.shields.io/badge/Codex-000000?style=for-the-badge&logo=openai&logoColor=white" alt="Codex"/>
 </p>
 <p align="center">
-  <img src="https://img.shields.io/badge/área-finanças_pessoais-E2AD67?style=flat-square" alt="Área"/>
-  <img src="https://img.shields.io/badge/tipo-aplicação_desktop-orange?style=flat-square" alt="Tipo"/>
-  <img src="https://img.shields.io/badge/cotações-AwesomeAPI-83B9AA?style=flat-square" alt="Cotações"/>
-  <img src="https://img.shields.io/badge/idioma-pt--BR-green?style=flat-square" alt="Idioma"/>
-  <img src="https://img.shields.io/badge/status-em_desenvolvimento-E2AD67?style=flat-square" alt="Em desenvolvimento"/>
+  <img src="https://img.shields.io/badge/area-personal_finance-E2AD67?style=flat-square" alt="Area"/>
+  <img src="https://img.shields.io/badge/type-desktop_application-orange?style=flat-square" alt="Type"/>
+  <img src="https://img.shields.io/badge/quotes-AwesomeAPI-83B9AA?style=flat-square" alt="Quotes"/>
+  <img src="https://img.shields.io/badge/app_language-Portuguese-green?style=flat-square" alt="App language"/>
+  <img src="https://img.shields.io/badge/status-in_development-E2AD67?style=flat-square" alt="In development"/>
 </p>
 
 <p align="center">
-  Aplicativo desktop de gestão de carteira com painel de patrimônio, evolução mensal
-  e registro de compras e proventos: renda fixa, FIIs, ações, cripto e ETFs numa só janela,
-  com alocação atual × desejada, fechamento mensal e cotação do dólar e do Bitcoin em tempo real.
+  Desktop portfolio management application with a net worth dashboard, monthly evolution and records of purchases
+  and dividends: fixed income, REITs (FIIs), stocks, crypto and ETFs in a single window, with current × target
+  allocation, monthly closing, and real-time dollar and Bitcoin quotes.
 </p>
 
 <p align="center">
-  <a href="#-visão-geral">Visão geral</a> •
-  <a href="#-em-números">Em números</a> •
-  <a href="#-telas">Telas</a> •
-  <a href="#-funcionalidades">Funcionalidades</a> •
-  <a href="#-como-as-contas-são-feitas">Como funciona</a> •
-  <a href="#-arquitetura">Arquitetura</a> •
-  <a href="#️-modelo-de-dados">Modelo de dados</a> •
-  <a href="#️-como-foi-desenvolvido">Desenvolvimento</a> •
-  <a href="#-estrutura-do-repositório">Estrutura</a>
+  <a href="#-overview">Overview</a> •
+  <a href="#-in-numbers">In numbers</a> •
+  <a href="#-screens">Screens</a> •
+  <a href="#-features">Features</a> •
+  <a href="#-how-the-calculations-work">How it works</a> •
+  <a href="#-architecture">Architecture</a> •
+  <a href="#️-data-model">Data model</a> •
+  <a href="#️-how-it-was-built">Development</a> •
+  <a href="#-repository-structure">Structure</a>
 </p>
 
 ---
 
-## 📌 Visão geral
+## 📌 Overview
 
-O **Profits** transforma um fluxo de gestão de investimentos baseado em planilha em um aplicativo desktop.
-A carteira reúne renda fixa, FIIs, ações, cripto e ETFs em abas próprias, com uma visão consolidada
-da alocação e do crescimento mensal.
+**Profits** turns a spreadsheet-based investment management workflow into a desktop application. The portfolio
+brings together fixed income, REITs (FIIs, Brazilian real estate investment funds), stocks, crypto and ETFs in
+their own tabs, with a consolidated view of allocation and monthly growth.
 
-| ❌ Problema | 💡 Solução | ✅ Resultado |
+> [!NOTE]
+> The application interface is in Portuguese and built around the Brazilian market (amounts in reais, FIIs and
+> ETFs bought in dollars). Labels from the interface appear in bold below, translated.
+
+| ❌ Problem | 💡 Solution | ✅ Result |
 |---|---|---|
-| Um ativo novo exige ajustar fórmulas e gráficos. | **+ Novo ativo** cadastra o código e salva o primeiro aporte num único formulário. | O cartão aparece na aba e a posição passa a compor o patrimônio e a alocação. |
-| O patrimônio e a evolução ficam distribuídos entre abas. | Roscas de carteira atual e desejada lado a lado, com metas editáveis. | A comparação usa as mesmas cores em ambas as roscas. |
-| Aportes e dividendos ficam espalhados em tabelas. | Cartões de ativos, histórico por código e janela de dividendos com filtros. | Quantidade, cotação, valor aportado e rendimento ficam juntos. |
-| ETFs envolvem aportes e compras em moedas diferentes. | Registro separado das remessas em reais e das compras em dólares. | O saldo em dólares entra na avaliação consolidada em reais. |
-| Cotação do dólar e do Bitcoin procurada à mão em outro site. | Consulta automática a cada **30 segundos** (AwesomeAPI). | Valor e horário da fonte sempre à vista nas abas ETFs e Cripto. |
-| Fechamento do mês copiado à mão, sujeito a erro. | **Fechar mês atual** grava os totais com conferências antes de salvar. | Nada é fechado com cotação pendente, fora de ordem ou com lançamento posterior. |
+| A new asset requires adjusting formulas and charts. | **+ New asset** registers the ticker and saves the first contribution in a single form. | The card appears in the tab and the position counts toward net worth and allocation. |
+| Net worth and its evolution are spread across tabs. | Current and target portfolio donuts side by side, with editable targets. | The comparison uses the same colors in both donuts. |
+| Contributions and dividends are scattered across tables. | Asset cards, history per ticker and a dividends window with filters. | Quantity, quote, amount invested and return stay together. |
+| ETFs involve contributions and purchases in different currencies. | Separate records for transfers in reais and purchases in dollars. | The dollar balance enters the consolidated valuation in reais. |
+| Dollar and Bitcoin quotes looked up by hand on another site. | Automatic lookup every **30 seconds** (AwesomeAPI). | Value and source time always visible in the ETFs and Crypto tabs. |
+| Monthly closing copied by hand, prone to errors. | **Close current month** saves the totals with checks before saving. | Nothing is closed with a pending quote, out of order or with a later entry. |
 
 ```mermaid
 mindmap
   root((Profits))
-    Geral
-      Patrimônio e aporte acumulado
-      Valorização e proventos
-      Alocação atual × desejada
-      Evolução mensal
-    Mensal
-      Fechamentos
-      Aporte e rendimento
-      Dividendo total
-    Classes de ativos
-      Renda fixa
-      FIIs
-      Ações
-      Cripto
-      ETFs em dólar
-    Lançamentos
-      Compras e aportes
-      Remessas em reais e dólares
-      Proventos e dividendos
-    Cotações
-      Dólar comercial
+    Overview
+      Net worth and total invested
+      Appreciation and dividends
+      Current × target allocation
+      Monthly evolution
+    Monthly
+      Closings
+      Contribution and return
+      Total dividends
+    Asset classes
+      Fixed income
+      REITs FIIs
+      Stocks
+      Crypto
+      ETFs in dollars
+    Entries
+      Purchases and contributions
+      Transfers in reais and dollars
+      Income and dividends
+    Quotes
+      Commercial dollar
       Bitcoin
-      A cada 30 segundos
-    Dados
-      SQLite local
-      Importação da planilha
-      Valores de origem preservados
+      Every 30 seconds
+    Data
+      Local SQLite
+      Spreadsheet import
+      Source values preserved
 ```
 
-### 🎯 Objetivos
+### 🎯 Goals
 
-| | Objetivo |
+| | Goal |
 |---|---|
-| 💼 | Reunir todos os investimentos numa única janela, por classe de ativo. |
-| 🎯 | Comparar a alocação atual com a desejada e enxergar onde aportar. |
-| 📈 | Acompanhar a evolução mensal do patrimônio, do rendimento e dos dividendos. |
-| 💱 | Tratar ativos em dólar sem perder a visão consolidada em reais. |
-| 📉 | Sair da planilha cheia de fórmulas sem perder o histórico dela. |
+| 💼 | Bring all investments together in a single window, by asset class. |
+| 🎯 | Compare the current allocation with the target and see where to invest next. |
+| 📈 | Track the monthly evolution of net worth, returns and dividends. |
+| 💱 | Handle dollar-denominated assets without losing the consolidated view in reais. |
+| 📉 | Move away from a formula-heavy spreadsheet without losing its history. |
 
-## 📊 Em números
+## 📊 In numbers
 
-| | Número | O que significa |
+| | Number | What it means |
 |---|---|---|
-| 🐍 | **~1.100 linhas** de Python em **2 arquivos** | Interface (`app.py`) separada das contas e do banco (`carteira.py`). |
-| 🗂️ | **7 abas** | Geral, Mensal e uma por classe: renda fixa, FIIs, ações, cripto e ETFs. |
-| 🗄️ | **9 tabelas** no SQLite | Compras, aportes, proventos, cotações, parâmetros, fechamentos (geral e por classe), metas e dados de origem. |
-| 📊 | **4 tipos de gráfico** | Rosca, linhas, barras e barras com valores ao passar o mouse (Qt Charts). |
-| ⏱️ | **30 segundos** | Intervalo da consulta automática do dólar e do Bitcoin. |
-| 📸 | **6 telas** documentadas | Todas com dados fictícios. |
+| 🐍 | **~1,100 lines** of Python in **2 files** | Interface (`app.py`) separated from calculations and database (`carteira.py`). |
+| 🗂️ | **7 tabs** | Overview, Monthly and one per class: fixed income, REITs, stocks, crypto and ETFs. |
+| 🗄️ | **9 tables** in SQLite | Purchases, contributions, dividends, quotes, parameters, closings (overall and per class), targets and source data. |
+| 📊 | **4 chart types** | Donut, line, bar and bar with values on hover (Qt Charts). |
+| ⏱️ | **30 seconds** | Interval for the automatic dollar and Bitcoin lookup. |
+| 📸 | **6 screens** documented | All with fictitious data. |
 
-## 📸 Telas
+## 📸 Screens
 
-Os saldos, ativos de exemplo, lançamentos e cotações das capturas são fictícios.
+The balances, sample assets, entries and quotes in the screenshots are fictitious.
 
 <p align="center">
-  <img src="docs/imagens/geral.png" alt="Painel geral do Profits" width="90%"/><br/>
-  <i>Geral · Visão consolidada: patrimônio, alocação atual × desejada e metas por classe</i>
+  <img src="docs/imagens/geral.png" alt="Profits overview dashboard" width="90%"/><br/>
+  <i>Overview · Consolidated view: net worth, current × target allocation and targets per class</i>
 </p>
 
 <p align="center">
-  <img src="docs/imagens/mensal.png" alt="Fechamentos e gráficos mensais" width="90%"/><br/>
-  <i>Mensal · Fechamentos e quatro gráficos de evolução</i>
+  <img src="docs/imagens/mensal.png" alt="Monthly closings and charts" width="90%"/><br/>
+  <i>Monthly · Closings and four evolution charts</i>
 </p>
 
-| FIIs · Alocação atual e desejada | FIIs · Aporte e rendimento |
+| REITs · Current and target allocation | REITs · Contribution and return |
 |---|---|
-| ![Metas e posições de FIIs](docs/imagens/fiis.png) | ![Gráficos mensais de FIIs](docs/imagens/fiis-historico.png) |
-| *Cartões dos ativos com preço médio e rendimento* | *Barras do rendimento e do aporte de cada mês* |
+| ![REIT targets and positions](docs/imagens/fiis.png) | ![Monthly REIT charts](docs/imagens/fiis-historico.png) |
+| *Asset cards with average price and return* | *Bars for each month's return and contribution* |
 
-| ETFs · Painel do dólar | Cripto · Painel do Bitcoin |
+| ETFs · Dollar panel | Crypto · Bitcoin panel |
 |---|---|
-| ![Cotação do dólar na aba ETFs](docs/imagens/etfs.png) | ![Cotação do Bitcoin na aba Cripto](docs/imagens/cripto.png) |
-| *Dólar comercial consultado sozinho, com o horário da fonte* | *Bitcoin em reais, atualizado a cada 30 segundos* |
+| ![Dollar quote in the ETFs tab](docs/imagens/etfs.png) | ![Bitcoin quote in the Crypto tab](docs/imagens/cripto.png) |
+| *Commercial dollar fetched automatically, with the source time* | *Bitcoin in reais, updated every 30 seconds* |
 
-## ✨ Funcionalidades
+## ✨ Features
 
-- **Geral** mostra patrimônio, aporte acumulado, valorização e proventos. As fatias exibem o percentual e o valor ao passar o mouse.
-- **Mensal** reúne a tabela de fechamentos e quatro gráficos de linha para aporte mensal, rendimento do mês, rendimento total e dividendo total.
-- **FIIs, ações e ETFs** comparam a alocação atual e a desejada em roscas lado a lado, com metas editáveis por ativo. A janela de dividendos mostra totais, gráfico mensal e pagamentos por data.
-- **Abas de investimento** exibem os gráficos de aporte e rendimento no fim da página. Rendimentos negativos têm cor própria e os valores aparecem ao passar o mouse. Em ETFs, a série de aportes mostra as remessas em reais.
-- **FIIs, ações e ETFs** têm cotação atual consultada a cada 5 minutos no [Yahoo Finance](https://finance.yahoo.com), sem conta nem chave. A [brapi](https://brapi.dev) e a [Finnhub](https://finnhub.io) ficam como reserva, se houver chaves em `dados/chaves.json`. Os valores dos ETFs aparecem também em reais, pelo dólar atual.
-- **ETFs e Cripto** consultam automaticamente o dólar comercial e o Bitcoin em reais a cada 30 segundos. Os painéis mostram o horário da fonte. As cotações usadas para avaliar a carteira são informadas na interface. [AwesomeAPI](https://docs.awesomeapi.com.br/api-de-moedas)
-- **Cada aba de classe** mostra, ao lado do aporte, do patrimônio e dos proventos, o **rendimento** da classe: patrimônio menos aporte, somando todos os ativos. Um destaque na cor da classe mostra o **rendimento com dividendos**: o rendimento somado aos proventos recebidos.
-- **Cartões** mostram os dados da posição. Use **+** para acrescentar um aporte e **…** para consultar o histórico.
-- **ETFs** abrem com os cartões em dólar. O botão **Ver em R$** converte os valores dos cartões pelo câmbio atual (USD/BRL) e volta para **Ver em US$**.
-- **Renda fixa** registra aportes e usa o saldo informado pelo usuário para avaliar o patrimônio.
-- **Tema Índigo e Âmbar** usa âmbar no Geral, azul glacial em renda fixa, lavanda em FIIs, coral em ações, jade em cripto e malva em ETFs.
+- **Overview** shows net worth, total invested, appreciation and dividends. The slices show the percentage and the value on hover.
+- **Monthly** brings together the closings table and four line charts for monthly contribution, monthly return, total return and total dividends.
+- **REITs, stocks and ETFs** compare the current and target allocation in side-by-side donuts, with editable targets per asset. The dividends window shows totals, a monthly chart and payments by date.
+- **Investment tabs** show the contribution and return charts at the bottom of the page. Negative returns have their own color and values appear on hover. In ETFs, the contributions series shows the transfers in reais.
+- **REITs, stocks and ETFs** have current quotes fetched every 5 minutes from [Yahoo Finance](https://finance.yahoo.com), with no account or key. [brapi](https://brapi.dev) and [Finnhub](https://finnhub.io) serve as fallbacks if keys are present in `dados/chaves.json`. ETF values also appear in reais, using the current dollar rate.
+- **ETFs and Crypto** automatically fetch the commercial dollar and Bitcoin in reais every 30 seconds. The panels show the source time. The quotes used to value the portfolio are entered in the interface. [AwesomeAPI](https://docs.awesomeapi.com.br/api-de-moedas)
+- **Each class tab** shows, next to the contribution, net worth and dividends, the class **return**: net worth minus contributions, adding up all assets. A highlight in the class color shows the **return with dividends**: the return plus the dividends received.
+- **Cards** show the position data. Use **+** to add a contribution and **…** to see the history.
+- **ETFs** open with the cards in dollars. The **View in R$** button converts the card values at the current exchange rate (USD/BRL) and switches back to **View in US$**.
+- **Fixed income** records contributions and uses the balance entered by the user to value the holdings.
+- **Indigo and Amber theme** uses amber in the Overview, glacial blue in fixed income, lavender in REITs, coral in stocks, jade in crypto and mauve in ETFs.
 
 <details>
-<summary><b>🔎 Mais detalhes de cada parte</b></summary>
+<summary><b>🔎 More details on each part</b></summary>
 
-| Parte | O que faz |
+| Part | What it does |
 |---|---|
-| 🃏 **Cartão do ativo** | Patrimônio atual em destaque, quantidade, preço médio, preço atual, total aportado e rendimento total. |
-| 📜 **Informações completas** | Histórico de aportes do ativo: data, valor, unidades, preço pago e a cotação informada em cada aporte. |
-| 💰 **Janela de dividendos** | Filtro por ativo e por período (últimos 12 meses ou todo o histórico), total recebido, último pagamento, média mensal, gráfico por mês e lista de pagamentos. |
-| 🎯 **Metas** | Percentual desejado por classe (no Geral) e por ativo (FIIs, ações e ETFs); a soma precisa dar 100 %. |
-| 💱 **Remessas** | Em ETFs, cada remessa guarda o valor pago em reais e os dólares recebidos depois das taxas. |
-| 📥 **Dados de origem** | Janela com os valores preservados da planilha original, aba por aba e célula por célula. |
-| 🛡️ **Conferências** | Ativo repetido, valores zerados, metas que não somam 100 % e câmbio inválido são recusados com uma mensagem clara. |
+| 🃏 **Asset card** | Current value highlighted, quantity, average price, current price, total invested and total return. |
+| 📜 **Full information** | Contribution history of the asset: date, amount, units, price paid and the quote entered at each contribution. |
+| 💰 **Dividends window** | Filter by asset and by period (last 12 months or the full history), total received, last payment, monthly average, chart by month and list of payments. |
+| 🎯 **Targets** | Target percentage per class (in the Overview) and per asset (REITs, stocks and ETFs); the total must add up to 100%. |
+| 💱 **Transfers** | In ETFs, each transfer stores the amount paid in reais and the dollars received after fees. |
+| 📥 **Source data** | Window with the values preserved from the original spreadsheet, tab by tab and cell by cell. |
+| 🛡️ **Checks** | Duplicate assets, zero values, targets that do not add up to 100% and invalid exchange rates are rejected with a clear message. |
 
 </details>
 
-## 🧠 Como as contas são feitas
+## 🧠 How the calculations work
 
-O patrimônio de cada classe é calculado em tempo real, a partir dos lançamentos; o fechamento mensal
-só grava o retrato do mês quando todas as informações estão completas.
+Each class's net worth is calculated in real time from the entries; the monthly closing only saves the month's
+snapshot when all the information is complete.
 
 ```mermaid
 flowchart LR
-    C["🛒 Compras<br/>quantidade × preço"] --> P["📦 Posição por ativo"]
-    Q["💲 Cotação informada"] --> P
-    P --> V["💼 Patrimônio da classe"]
-    RF["🏦 Saldo da renda fixa<br/>(informado)"] --> V
-    R["💱 Remessas em dólar<br/>− compras em dólar"] -->|"× câmbio"| V
-    V --> G["📊 Geral<br/>patrimônio, valorização, alocação"]
-    A["➕ Aportes"] --> G
-    D["💰 Proventos"] --> G
+    C["🛒 Purchases<br/>quantity × price"] --> P["📦 Position per asset"]
+    Q["💲 Entered quote"] --> P
+    P --> V["💼 Class net worth"]
+    RF["🏦 Fixed income balance<br/>(entered)"] --> V
+    R["💱 Dollar transfers<br/>− dollar purchases"] -->|"× exchange rate"| V
+    V --> G["📊 Overview<br/>net worth, appreciation, allocation"]
+    A["➕ Contributions"] --> G
+    D["💰 Dividends"] --> G
     classDef ambar fill:#f4c884,stroke:#9c651d,color:#422908
     classDef lavanda fill:#ddd5fc,stroke:#7970ad,color:#322958
     classDef jade fill:#bfe8d8,stroke:#4d8e7a,color:#1d4439
@@ -188,13 +202,13 @@ flowchart LR
 
 ```mermaid
 flowchart TD
-    F(["Fechar mês atual"]) --> M{"Mês depois do<br/>último fechamento?"}
-    M -- não --> X1["⚠️ Escolha um mês posterior"]
-    M -- sim --> L{"Há lançamento<br/>depois do mês?"}
-    L -- sim --> X2["⚠️ Lançamentos posteriores"]
-    L -- não --> P{"Saldo, câmbio e<br/>cotações completos?"}
-    P -- não --> X3["⚠️ Preencha os pendentes"]
-    P -- sim --> S["✅ Grava totais do mês<br/>geral e por classe"]
+    F(["Close current month"]) --> M{"Month after the<br/>last closing?"}
+    M -- no --> X1["⚠️ Choose a later month"]
+    M -- yes --> L{"Any entry<br/>after the month?"}
+    L -- yes --> X2["⚠️ Later entries"]
+    L -- no --> P{"Balance, exchange rate and<br/>quotes complete?"}
+    P -- no --> X3["⚠️ Fill in the pending items"]
+    P -- yes --> S["✅ Saves the month's totals<br/>overall and per class"]
     classDef ok fill:#bfe8d8,stroke:#4d8e7a,color:#1d4439
     classDef aviso fill:#f4c884,stroke:#9c651d,color:#422908
     class S ok
@@ -202,22 +216,22 @@ flowchart TD
 ```
 
 > [!NOTE]
-> Enquanto falta alguma cotação ou o saldo da renda fixa, o Geral avisa quais classes estão
-> pendentes e a alocação usa só as classes com saldo conhecido.
+> While a quote or the fixed income balance is missing, the Overview flags which classes are pending and the
+> allocation uses only the classes with a known balance.
 
-## 🧩 Arquitetura
+## 🧩 Architecture
 
 ```mermaid
 flowchart TB
     Profits(["Profits"])
-    Profits --- Geral(["Geral · Patrimônio e metas"])
-    Profits --- Mensal(["Mensal · Fechamentos e evolução"])
-    Profits --- Classes(["Carteira · Renda fixa, FIIs, ações, cripto e ETFs"])
-    Profits --- Mercado(["Cotações · Dólar e Bitcoin"])
-    Classes --- Operacoes(["Compras, aportes, remessas e proventos"])
-    Classes --- Dados(["SQLite · Carteira local"])
+    Profits --- Geral(["Overview · Net worth and targets"])
+    Profits --- Mensal(["Monthly · Closings and evolution"])
+    Profits --- Classes(["Portfolio · Fixed income, REITs, stocks, crypto and ETFs"])
+    Profits --- Mercado(["Quotes · Dollar and Bitcoin"])
+    Classes --- Operacoes(["Purchases, contributions, transfers and dividends"])
+    Classes --- Dados(["SQLite · Local portfolio"])
     Mensal --- Dados
-    Planilha(["Planilha · Importação pelo código-fonte"]) -.-> Dados
+    Planilha(["Spreadsheet · Import through the source code"]) -.-> Dados
     classDef ambar fill:#f4c884,stroke:#9c651d,color:#422908
     classDef azul fill:#bee4f5,stroke:#4885a2,color:#163b51
     classDef lavanda fill:#ddd5fc,stroke:#7970ad,color:#322958
@@ -231,46 +245,46 @@ flowchart TB
 ```
 
 <details>
-<summary><b>🧱 Camadas</b></summary>
+<summary><b>🧱 Layers</b></summary>
 
 ```mermaid
 flowchart LR
-    UI["🖥️ Interface<br/>app.py<br/>abas, cartões, formulários, gráficos"] --> REG["⚙️ Carteira<br/>carteira.py<br/>posições, totais, fechamento, importação"]
-    REG --> DB[("🗄️ SQLite<br/>no computador do usuário")]
-    UI -. "a cada 30 s" .-> API["🌐 AwesomeAPI<br/>USD/BRL e BTC/BRL"]
-    XLS["📊 Planilha original<br/>(só leitura)"] -.-> REG
+    UI["🖥️ Interface<br/>app.py<br/>tabs, cards, forms, charts"] --> REG["⚙️ Portfolio<br/>carteira.py<br/>positions, totals, closing, import"]
+    REG --> DB[("🗄️ SQLite<br/>on the user's computer")]
+    UI -. "every 30 s" .-> API["🌐 AwesomeAPI<br/>USD/BRL and BTC/BRL"]
+    XLS["📊 Original spreadsheet<br/>(read only)"] -.-> REG
 ```
 
-A planilha e o banco ficam só no computador do usuário e nunca vão para o repositório.
+The spreadsheet and the database stay only on the user's computer and never go into the repository.
 
 </details>
 
-| Tecnologia | Aplicação no projeto |
+| Technology | Use in the project |
 |---|---|
-| Python | Operações da carteira, cálculos e importação. |
-| PySide6 e Qt Charts | Interface desktop, formulários, tabelas e gráficos. |
-| SQLite | Armazenamento local dos registros e fechamentos. |
-| openpyxl | Leitura da planilha na importação inicial. |
-| Qt Network + AwesomeAPI | Consulta do dólar comercial e do Bitcoin em reais, sem travar a janela. |
-| Yahoo Finance (`mercado.py`) | Cotações de FIIs, ações e ETFs, sem conta nem chave. |
-| PyInstaller | Versão para Windows com ícone da moeda e abertura maximizada. |
-| Git e GitHub | Histórico do projeto e pull requests. |
-| Codex (OpenAI) | IA usada como ferramenta de desenvolvimento, com as regras definidas manualmente. |
+| Python | Portfolio operations, calculations and import. |
+| PySide6 and Qt Charts | Desktop interface, forms, tables and charts. |
+| SQLite | Local storage of entries and closings. |
+| openpyxl | Reading the spreadsheet during the initial import. |
+| Qt Network + AwesomeAPI | Fetching the commercial dollar and Bitcoin in reais without freezing the window. |
+| Yahoo Finance (`mercado.py`) | Quotes for REITs, stocks and ETFs, with no account or key. |
+| PyInstaller | Windows version with the coin icon, opening maximized. |
+| Git and GitHub | Project history and pull requests. |
+| Codex (OpenAI) | AI used as a development tool, with the rules defined manually. |
 
-## 🗃️ Modelo de dados
+## 🗃️ Data model
 
-| Registro | Informações guardadas |
+| Record | Information stored |
 |---|---|
-| Compras | Classe, data, ativo, quantidade, preço unitário e valor pago. |
-| Aportes e remessas | Classe, data, montante em reais e dólares recebidos, quando aplicável. |
-| Proventos | Classe, data, ativo e valor recebido. |
-| Cotações e parâmetros | Último preço informado por ativo, câmbio e saldo de renda fixa. |
-| Fechamentos | Totais mensais de aportes, patrimônio, rendimento e proventos. |
-| Metas | Percentual desejado por classe e por ativo em FIIs, ações e ETFs. |
-| Dados de origem | Valores da planilha local identificados por aba e célula. |
+| Purchases | Class, date, asset, quantity, unit price and amount paid. |
+| Contributions and transfers | Class, date, amount in reais and dollars received, when applicable. |
+| Dividends | Class, date, asset and amount received. |
+| Quotes and parameters | Last price entered per asset, exchange rate and fixed income balance. |
+| Closings | Monthly totals of contributions, net worth, return and dividends. |
+| Targets | Target percentage per class and per asset in REITs, stocks and ETFs. |
+| Source data | Values from the local spreadsheet, identified by tab and cell. |
 
 <details>
-<summary><b>🗄️ Diagrama das tabelas</b></summary>
+<summary><b>🗄️ Table diagram</b></summary>
 
 ```mermaid
 erDiagram
@@ -322,87 +336,95 @@ erDiagram
         text celula PK
         text valor
     }
-    COMPRAS }o--|| COTACOES : "classe + ativo"
-    PROVENTOS }o--o| COTACOES : "classe + ativo"
-    MENSAL ||--o{ MENSAL_CLASSE : "mês"
+    COMPRAS }o--|| COTACOES : "class + asset"
+    PROVENTOS }o--o| COTACOES : "class + asset"
+    MENSAL ||--o{ MENSAL_CLASSE : "month"
 ```
 
-As metas, o câmbio e o saldo da renda fixa ficam em `PARAMETROS` (nome → valor).
+Table and column names are in Portuguese: `COMPRAS` (purchases), `COTACOES` (quotes), `APORTES` (contributions),
+`PROVENTOS` (dividends), `PARAMETROS` (parameters), `MENSAL` (monthly closing) and `ORIGEM_PLANILHA` (spreadsheet
+source). Targets, the exchange rate and the fixed income balance are stored in `PARAMETROS` (name → value).
 
 </details>
 
-## 🛠️ Como foi desenvolvido
+## 🛠️ How it was built
 
-| Prática | Como foi aplicada |
+| Practice | How it was applied |
 |---|---|
-| 🔀 **Pull requests** | A primeira versão foi feita num branch próprio e juntada por pull request. |
-| 🧱 **Camadas separadas** | Contas e banco em `carteira.py`, sem depender da tela; a interface só mostra e coleta dados. |
-| 🔒 **Dados protegidos** | Planilha, banco e executável ficam fora do Git; as fotos usam carteira fictícia. |
-| 📥 **Migração fiel** | A planilha original só é lida, e as células sem campo próprio ficam guardadas para consulta. |
-| 🤖 **IA como ferramenta** | Desenvolvimento com o Codex (OpenAI): as regras são definidas manualmente e cada etapa é revisada e aprovada. |
+| 🔀 **Pull requests** | The first version was built on its own branch and merged through a pull request. |
+| 🧱 **Separated layers** | Calculations and database in `carteira.py`, independent of the screen; the interface only displays and collects data. |
+| 🔒 **Protected data** | Spreadsheet, database and executable stay out of Git; the screenshots use a fictitious portfolio. |
+| 📥 **Faithful migration** | The original spreadsheet is only read, and cells without their own field are kept for reference. |
+| 🤖 **AI as a tool** | Developed with Codex (OpenAI): the rules are defined manually and each step is reviewed and approved. |
 
-### 🗺️ Roteiro
+### 🗺️ Roadmap
 
-- [x] Painel geral e abas por classe de ativo.
-- [x] Registro de compras, aportes, remessas e proventos.
-- [x] Importação inicial e fechamento mensal.
-- [x] Consulta automática do dólar e do Bitcoin em reais.
-- [x] Executável para Windows com ícone da moeda e abertura maximizada.
+- [x] Overview dashboard and tabs per asset class.
+- [x] Records of purchases, contributions, transfers and dividends.
+- [x] Initial import and monthly closing.
+- [x] Automatic dollar and Bitcoin lookup in reais.
+- [x] Windows executable with the coin icon, opening maximized.
 
 <details>
-<summary><b>📅 História do projeto</b></summary>
+<summary><b>📅 Project history</b></summary>
 
-| Etapa | O que mudou |
+| Stage | What changed |
 |---|---|
-| 🌱 Primeira versão | Aplicativo desktop de gestão de carteira, com abas por classe e banco local (PR #1). |
-| 🌍 Configuração regional | Números e datas no formato brasileiro desde a abertura. |
-| 🎨 Painel renovado | Roscas de alocação atual × desejada, cartões de ativos e janela de dividendos. |
-| 💱 Cotações e Windows | Dólar e Bitcoin automáticos e versão para Windows. |
-| 📖 Portfólio | README completo com telas, arquitetura e modelo de dados. |
+| 🌱 First version | Desktop portfolio management application, with tabs per class and a local database (PR #1). |
+| 🌍 Regional settings | Numbers and dates in Brazilian format from startup. |
+| 🎨 Redesigned dashboard | Current × target allocation donuts, asset cards and dividends window. |
+| 💱 Quotes and Windows | Automatic dollar and Bitcoin quotes and a Windows version. |
+| 📖 Portfolio | Complete README with screens, architecture and data model. |
 
 </details>
 
-## 📁 Estrutura do repositório
+## 📁 Repository structure
 
 ```text
 Profits/
-├── app.py              # janela, abas, formulários, tabelas e gráficos
-├── carteira.py         # banco, importação e cálculos da carteira
-├── requirements.txt    # dependências
-├── assets/moeda.png    # ícone da moeda
-└── docs/imagens/       # telas com dados fictícios
+├── app.py              # window, tabs, forms, tables and charts
+├── carteira.py         # database, import and portfolio calculations
+├── requirements.txt    # dependencies
+├── assets/moeda.png    # coin icon
+├── docs/imagens/       # screens with fictitious data
+├── README.md           # this page (English)
+└── README.pt-BR.md     # this page (Portuguese)
 ```
 
 <details>
-<summary>Estrutura do repositório</summary>
+<summary>Repository structure</summary>
 
-| Arquivo | Responsabilidade |
+| File | Responsibility |
 |---|---|
-| `app.py` | Janela, formulários, tabelas e gráficos. |
-| `carteira.py` | Armazenamento, importação e cálculos da carteira. |
-| `requirements.txt` | Dependências do aplicativo. |
-| `assets/moeda.png` | Ícone da moeda com fundo transparente. |
-| `docs/imagens/` | Capturas da interface com dados fictícios. |
+| `app.py` | Window, forms, tables and charts. |
+| `carteira.py` | Storage, import and portfolio calculations. |
+| `requirements.txt` | Application dependencies. |
+| `assets/moeda.png` | Coin icon with a transparent background. |
+| `docs/imagens/` | Interface screenshots with fictitious data. |
 
-A planilha e o banco da carteira ficam no computador do usuário e são ignorados pelo Git.
+The spreadsheet and the portfolio database stay on the user's computer and are ignored by Git.
 
 </details>
 
-## 🏅 Competências demonstradas
+## 🏅 Skills demonstrated
 
-| | Competência |
+| | Skill |
 |---|---|
-| 🐍 | Desenvolvimento de aplicações desktop em Python com PySide6. |
-| 📊 | Visualização de dados financeiros com Qt Charts (roscas, linhas e barras interativas). |
-| 🌐 | Consumo de API pública sem travar a interface (requisições assíncronas). |
-| 🗃️ | Modelagem e persistência de dados em SQLite. |
-| 📥 | Migração de dados de planilha legada, preservando a origem. |
-| 💱 | Regras de negócio com várias moedas e consolidação em reais. |
-| 🎨 | Identidade visual própria, com uma cor por classe de ativo. |
-| 🤖 | Uso de IA (Codex) como ferramenta de desenvolvimento, com as regras sob controle manual. |
+| 🐍 | Desktop application development in Python with PySide6. |
+| 📊 | Financial data visualization with Qt Charts (interactive donut, line and bar charts). |
+| 🌐 | Consuming a public API without freezing the interface (asynchronous requests). |
+| 🗃️ | Data modeling and persistence in SQLite. |
+| 📥 | Data migration from a legacy spreadsheet, preserving the source. |
+| 💱 | Business rules with multiple currencies and consolidation in reais. |
+| 🎨 | Custom visual identity, with one color per asset class. |
+| 🤖 | Use of AI (Codex) as a development tool, with the rules under manual control. |
 
 ---
 
 <p align="center">
-  <b>O Profits reúne lançamentos, posições e fechamentos mensais em uma única interface.</b>
+  <b>Profits brings entries, positions and monthly closings together in a single interface.</b>
+</p>
+
+<p align="center">
+  🌐 <a href="README.pt-BR.md">Ler esta página em português</a>
 </p>
