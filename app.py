@@ -1010,16 +1010,23 @@ class Janela(QMainWindow):
 
 
 def main():
+    if sys.platform == "win32":
+        # Sem identificador próprio, a barra de tarefas agrupa o programa como "Python".
+        import ctypes
+        ctypes.windll.shell32.SetCurrentProcessExplicitAppUserModelID("Profits.Carteira")
     QLocale.setDefault(QLocale("pt_BR"))
     app = QApplication([])
     app.setApplicationName("Profits")
+    icone = next((p for p in (RECURSOS / "moeda.png", PASTA / "assets" / "moeda.png",
+                              RECURSOS / "assets" / "moeda.png") if p.exists()), None)
+    if icone:
+        app.setWindowIcon(QIcon(str(icone)))
     pasta_dados = PASTA / "dados"
     executavel = getattr(sys, "frozen", False)
     if executavel:
         pasta_dados = Path(QStandardPaths.writableLocation(
             QStandardPaths.StandardLocation.AppLocalDataLocation
         ))
-        app.setWindowIcon(QIcon(str(RECURSOS / "moeda.png")))
     app.setStyle("Fusion")
     app.setStyleSheet(TEMA)
     caminho_banco = pasta_dados / "carteira.sqlite"
