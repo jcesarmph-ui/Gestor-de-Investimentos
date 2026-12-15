@@ -8,7 +8,12 @@
 
 ---
 
-# Profits
+<img width="100%" src="docs/img/pf_pt_hero.svg" alt="Profits"/>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1200&color=58A6FF&center=true&vCenter=true&width=820&lines=Toda+a+carteira+numa+s%C3%B3+janela%3BAloca%C3%A7%C3%A3o+atual+%C3%97+desejada%3BFechamento+mensal+autom%C3%A1tico%3BCota%C3%A7%C3%A3o+do+d%C3%B3lar+e+do+Bitcoin+em+tempo+real" alt=""/>
+</p>
+
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
@@ -52,6 +57,8 @@
 
 ---
 
+<img width="100%" src="docs/img/pf_pt_sec_1.svg" alt=""/>
+
 ## 📌 Visão geral
 
 O **Profits** transforma um fluxo de gestão de investimentos baseado em planilha em um aplicativo desktop.
@@ -67,37 +74,9 @@ da alocação e do crescimento mensal.
 | Cotação do dólar e do Bitcoin procurada à mão em outro site. | Consulta automática a cada **30 segundos** (AwesomeAPI). | Valor e horário da fonte sempre à vista nas abas ETFs e Cripto. |
 | Fechamento do mês copiado à mão, sujeito a erro. | **Fechar mês atual** grava os totais com conferências antes de salvar. | Nada é fechado com cotação pendente, fora de ordem ou com lançamento posterior. |
 
-```mermaid
-mindmap
-  root((Profits))
-    Geral
-      Patrimônio e aporte acumulado
-      Valorização e proventos
-      Alocação atual × desejada
-      Evolução mensal
-    Mensal
-      Fechamentos
-      Aporte e rendimento
-      Dividendo total
-    Classes de ativos
-      Renda fixa
-      FIIs
-      Ações
-      Cripto
-      ETFs em dólar
-    Lançamentos
-      Compras e aportes
-      Remessas em reais e dólares
-      Proventos e dividendos
-    Cotações
-      Dólar comercial
-      Bitcoin
-      A cada 30 segundos
-    Dados
-      SQLite local
-      Importação da planilha
-      Valores de origem preservados
-```
+<p align="center">
+  <img src="docs/img/mm_README_pt-BR_1.svg" alt="Diagrama 1"/>
+</p>
 
 ### 🎯 Objetivos
 
@@ -109,7 +88,17 @@ mindmap
 | 💱 | Tratar ativos em dólar sem perder a visão consolidada em reais. |
 | 📉 | Sair da planilha cheia de fórmulas sem perder o histórico dela. |
 
+<img width="100%" src="docs/img/pf_pt_sec_2.svg" alt=""/>
+
 ## 📊 Em números
+
+<table>
+<tr><td width="33%"><img src="docs/img/pf_pt_card_1.svg" alt="~1.100 linhas"/></td><td width="33%"><img src="docs/img/pf_pt_card_2.svg" alt="7 abas"/></td><td width="33%"><img src="docs/img/pf_pt_card_3.svg" alt="9 tabelas"/></td></tr>
+<tr><td width="33%"><img src="docs/img/pf_pt_card_4.svg" alt="4 tipos de gráfico"/></td><td width="33%"><img src="docs/img/pf_pt_card_5.svg" alt="30 segundos"/></td><td width="33%"><img src="docs/img/pf_pt_card_6.svg" alt="6 telas"/></td></tr>
+</table>
+
+<details>
+<summary><b>📋 Ver todos os números com explicação</b></summary>
 
 | | Número | O que significa |
 |---|---|---|
@@ -120,29 +109,62 @@ mindmap
 | ⏱️ | **30 segundos** | Intervalo da consulta automática do dólar e do Bitcoin. |
 | 📸 | **6 telas** documentadas | Todas com dados fictícios. |
 
+</details>
+
+<img width="100%" src="docs/img/pf_pt_sec_3.svg" alt=""/>
+
 ## 📸 Telas
 
 Os saldos, ativos de exemplo, lançamentos e cotações das capturas são fictícios.
 
 <p align="center">
-  <img src="docs/imagens/geral.png" alt="Painel geral do Profits" width="90%"/><br/>
-  <i>Geral · Visão consolidada: patrimônio, alocação atual × desejada e metas por classe</i>
+  <img width="100%" src="docs/img/pf_pt_tela_1.svg" alt="Painel geral do Profits"/><br/>
+  <img width="100%" src="docs/imagens/geral.png" alt="Painel geral do Profits"/><br/>
+  <sub><i>Geral · Visão consolidada: patrimônio, alocação atual × desejada e metas por classe</i></sub>
 </p>
 
 <p align="center">
-  <img src="docs/imagens/mensal.png" alt="Fechamentos e gráficos mensais" width="90%"/><br/>
-  <i>Mensal · Fechamentos e quatro gráficos de evolução</i>
+  <img width="100%" src="docs/img/pf_pt_tela_2.svg" alt="Fechamentos e gráficos mensais"/><br/>
+  <img width="100%" src="docs/imagens/mensal.png" alt="Fechamentos e gráficos mensais"/><br/>
+  <sub><i>Mensal · Fechamentos e quatro gráficos de evolução</i></sub>
 </p>
 
+<p align="center">
+  <img width="100%" src="docs/img/pf_pt_tela_3.svg" alt="Metas e posições de FIIs"/><br/>
+  <img width="100%" src="docs/imagens/fiis.png" alt="Metas e posições de FIIs"/><br/>
+  <sub><i>Cartões dos ativos com preço médio e rendimento</i></sub>
+</p>
+
+<p align="center">
+  <img width="100%" src="docs/img/pf_pt_tela_4.svg" alt="Gráficos mensais de FIIs"/><br/>
+  <img width="100%" src="docs/imagens/fiis-historico.png" alt="Gráficos mensais de FIIs"/><br/>
+  <sub><i>Barras do rendimento e do aporte de cada mês</i></sub>
+</p>
+
+<p align="center">
+  <img width="100%" src="docs/img/pf_pt_tela_5.svg" alt="Cotação do dólar na aba ETFs"/><br/>
+  <img width="100%" src="docs/imagens/etfs.png" alt="Cotação do dólar na aba ETFs"/><br/>
+  <sub><i>Dólar comercial consultado sozinho, com o horário da fonte</i></sub>
+</p>
+
+<details>
+<summary><b>🖼️ Mais 1 telas em tamanho grande</b></summary>
+
+<p align="center">
+  <img width="100%" src="docs/img/pf_pt_tela_6.svg" alt="Cotação do Bitcoin na aba Cripto"/><br/>
+  <img width="100%" src="docs/imagens/cripto.png" alt="Cotação do Bitcoin na aba Cripto"/><br/>
+  <sub><i>Bitcoin em reais, atualizado a cada 30 segundos</i></sub>
+</p>
+
+</details>
+
+  
+
 | FIIs · Alocação atual e desejada | FIIs · Aporte e rendimento |
-|---|---|
-| ![Metas e posições de FIIs](docs/imagens/fiis.png) | ![Gráficos mensais de FIIs](docs/imagens/fiis-historico.png) |
-| *Cartões dos ativos com preço médio e rendimento* | *Barras do rendimento e do aporte de cada mês* |
 
 | ETFs · Painel do dólar | Cripto · Painel do Bitcoin |
-|---|---|
-| ![Cotação do dólar na aba ETFs](docs/imagens/etfs.png) | ![Cotação do Bitcoin na aba Cripto](docs/imagens/cripto.png) |
-| *Dólar comercial consultado sozinho, com o horário da fonte* | *Bitcoin em reais, atualizado a cada 30 segundos* |
+
+<img width="100%" src="docs/img/pf_pt_sec_4.svg" alt=""/>
 
 ## ✨ Funcionalidades
 
@@ -173,83 +195,39 @@ Os saldos, ativos de exemplo, lançamentos e cotações das capturas são fictí
 
 </details>
 
+<img width="100%" src="docs/img/pf_pt_sec_5.svg" alt=""/>
+
 ## 🧠 Como as contas são feitas
 
 O patrimônio de cada classe é calculado em tempo real, a partir dos lançamentos; o fechamento mensal
 só grava o retrato do mês quando todas as informações estão completas.
 
-```mermaid
-flowchart LR
-    C["🛒 Compras<br/>quantidade × preço"] --> P["📦 Posição por ativo"]
-    Q["💲 Cotação informada"] --> P
-    P --> V["💼 Patrimônio da classe"]
-    RF["🏦 Saldo da renda fixa<br/>(informado)"] --> V
-    R["💱 Remessas em dólar<br/>− compras em dólar"] -->|"× câmbio"| V
-    V --> G["📊 Geral<br/>patrimônio, valorização, alocação"]
-    A["➕ Aportes"] --> G
-    D["💰 Proventos"] --> G
-    classDef ambar fill:#f4c884,stroke:#9c651d,color:#422908
-    classDef lavanda fill:#ddd5fc,stroke:#7970ad,color:#322958
-    classDef jade fill:#bfe8d8,stroke:#4d8e7a,color:#1d4439
-    class G ambar
-    class C,P,Q,A,D lavanda
-    class RF,R,V jade
-```
+<p align="center">
+  <img src="docs/img/mm_README_pt-BR_2.svg" alt="Diagrama 2"/>
+</p>
 
-```mermaid
-flowchart TD
-    F(["Fechar mês atual"]) --> M{"Mês depois do<br/>último fechamento?"}
-    M -- não --> X1["⚠️ Escolha um mês posterior"]
-    M -- sim --> L{"Há lançamento<br/>depois do mês?"}
-    L -- sim --> X2["⚠️ Lançamentos posteriores"]
-    L -- não --> P{"Saldo, câmbio e<br/>cotações completos?"}
-    P -- não --> X3["⚠️ Preencha os pendentes"]
-    P -- sim --> S["✅ Grava totais do mês<br/>geral e por classe"]
-    classDef ok fill:#bfe8d8,stroke:#4d8e7a,color:#1d4439
-    classDef aviso fill:#f4c884,stroke:#9c651d,color:#422908
-    class S ok
-    class X1,X2,X3 aviso
-```
+<p align="center">
+  <img src="docs/img/mm_README_pt-BR_3.svg" alt="Diagrama 3"/>
+</p>
 
 > [!NOTE]
 > Enquanto falta alguma cotação ou o saldo da renda fixa, o Geral avisa quais classes estão
 > pendentes e a alocação usa só as classes com saldo conhecido.
 
+<img width="100%" src="docs/img/pf_pt_sec_6.svg" alt=""/>
+
 ## 🧩 Arquitetura
 
-```mermaid
-flowchart TB
-    Profits(["Profits"])
-    Profits --- Geral(["Geral · Patrimônio e metas"])
-    Profits --- Mensal(["Mensal · Fechamentos e evolução"])
-    Profits --- Classes(["Carteira · Renda fixa, FIIs, ações, cripto e ETFs"])
-    Profits --- Mercado(["Cotações · Dólar e Bitcoin"])
-    Classes --- Operacoes(["Compras, aportes, remessas e proventos"])
-    Classes --- Dados(["SQLite · Carteira local"])
-    Mensal --- Dados
-    Planilha(["Planilha · Importação pelo código-fonte"]) -.-> Dados
-    classDef ambar fill:#f4c884,stroke:#9c651d,color:#422908
-    classDef azul fill:#bee4f5,stroke:#4885a2,color:#163b51
-    classDef lavanda fill:#ddd5fc,stroke:#7970ad,color:#322958
-    classDef jade fill:#bfe8d8,stroke:#4d8e7a,color:#1d4439
-    classDef coral fill:#f6cdc5,stroke:#ac6863,color:#592c29
-    class Profits,Geral ambar
-    class Mensal,Planilha azul
-    class Classes,Operacoes lavanda
-    class Mercado jade
-    class Dados coral
-```
+<p align="center">
+  <img src="docs/img/mm_README_pt-BR_4.svg" alt="Diagrama 4"/>
+</p>
 
 <details>
 <summary><b>🧱 Camadas</b></summary>
 
-```mermaid
-flowchart LR
-    UI["🖥️ Interface<br/>app.py<br/>abas, cartões, formulários, gráficos"] --> REG["⚙️ Carteira<br/>carteira.py<br/>posições, totais, fechamento, importação"]
-    REG --> DB[("🗄️ SQLite<br/>no computador do usuário")]
-    UI -. "a cada 30 s" .-> API["🌐 AwesomeAPI<br/>USD/BRL e BTC/BRL"]
-    XLS["📊 Planilha original<br/>(só leitura)"] -.-> REG
-```
+<p align="center">
+  <img src="docs/img/mm_README_pt-BR_5.svg" alt="Diagrama 5"/>
+</p>
 
 A planilha e o banco ficam só no computador do usuário e nunca vão para o repositório.
 
@@ -267,6 +245,8 @@ A planilha e o banco ficam só no computador do usuário e nunca vão para o rep
 | Git e GitHub | Histórico do projeto e pull requests. |
 | Codex (OpenAI) | IA usada como ferramenta de desenvolvimento, com as regras definidas manualmente. |
 
+<img width="100%" src="docs/img/pf_pt_sec_7.svg" alt=""/>
+
 ## 🗃️ Modelo de dados
 
 | Registro | Informações guardadas |
@@ -282,64 +262,15 @@ A planilha e o banco ficam só no computador do usuário e nunca vão para o rep
 <details>
 <summary><b>🗄️ Diagrama das tabelas</b></summary>
 
-```mermaid
-erDiagram
-    COMPRAS {
-        text classe
-        text dia
-        text ativo
-        real quantidade
-        real preco
-        real custo
-        real cotacao_registrada
-    }
-    COTACOES {
-        text classe PK
-        text ativo PK
-        real preco
-    }
-    APORTES {
-        text classe
-        text dia
-        real reais
-        real dolares
-    }
-    PROVENTOS {
-        text classe
-        text dia
-        text ativo
-        real valor
-    }
-    PARAMETROS {
-        text nome PK
-        real valor
-    }
-    MENSAL {
-        text mes PK
-        real aporte_total
-        real patrimonio
-        real ganho_mes
-        real provento_total
-    }
-    MENSAL_CLASSE {
-        text classe PK
-        text mes PK
-        real patrimonio
-        real ganho_total
-    }
-    ORIGEM_PLANILHA {
-        text aba PK
-        text celula PK
-        text valor
-    }
-    COMPRAS }o--|| COTACOES : "classe + ativo"
-    PROVENTOS }o--o| COTACOES : "classe + ativo"
-    MENSAL ||--o{ MENSAL_CLASSE : "mês"
-```
+<p align="center">
+  <img src="docs/img/mm_README_pt-BR_6.svg" alt="Diagrama 6"/>
+</p>
 
 As metas, o câmbio e o saldo da renda fixa ficam em `PARAMETROS` (nome → valor).
 
 </details>
+
+<img width="100%" src="docs/img/pf_pt_sec_8.svg" alt=""/>
 
 ## 🛠️ Como foi desenvolvido
 
@@ -372,6 +303,8 @@ As metas, o câmbio e o saldo da renda fixa ficam em `PARAMETROS` (nome → valo
 
 </details>
 
+<img width="100%" src="docs/img/pf_pt_sec_9.svg" alt=""/>
+
 ## 📁 Estrutura do repositório
 
 ```text
@@ -398,6 +331,8 @@ A planilha e o banco da carteira ficam no computador do usuário e são ignorado
 
 </details>
 
+<img width="100%" src="docs/img/pf_pt_sec_10.svg" alt=""/>
+
 ## 🏅 Competências demonstradas
 
 | | Competência |
@@ -419,4 +354,8 @@ A planilha e o banco da carteira ficam no computador do usuário e são ignorado
 
 <p align="center">
   🌐 <a href="README.md">Read this page in English</a>
+</p>
+
+<p align="center">
+  <img width="100%" src="docs/img/pf_rodape.svg" alt=""/>
 </p>

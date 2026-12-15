@@ -8,7 +8,12 @@
 
 ---
 
-# Profits
+<img width="100%" src="docs/img/pf_en_hero.svg" alt="Profits"/>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1200&color=58A6FF&center=true&vCenter=true&width=820&lines=Your+whole+portfolio+in+one+window%3BCurrent+%C3%97+target+allocation%3BAutomatic+monthly+close%3BLive+dollar+and+Bitcoin+quotes" alt=""/>
+</p>
+
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
@@ -52,6 +57,8 @@
 
 ---
 
+<img width="100%" src="docs/img/pf_en_sec_1.svg" alt=""/>
+
 ## 📌 Overview
 
 **Profits** turns a spreadsheet-based investment management workflow into a desktop application. The portfolio
@@ -71,37 +78,9 @@ their own tabs, with a consolidated view of allocation and monthly growth.
 | Dollar and Bitcoin quotes looked up by hand on another site. | Automatic lookup every **30 seconds** (AwesomeAPI). | Value and source time always visible in the ETFs and Crypto tabs. |
 | Monthly closing copied by hand, prone to errors. | **Close current month** saves the totals with checks before saving. | Nothing is closed with a pending quote, out of order or with a later entry. |
 
-```mermaid
-mindmap
-  root((Profits))
-    Overview
-      Net worth and total invested
-      Appreciation and dividends
-      Current × target allocation
-      Monthly evolution
-    Monthly
-      Closings
-      Contribution and return
-      Total dividends
-    Asset classes
-      Fixed income
-      REITs FIIs
-      Stocks
-      Crypto
-      ETFs in dollars
-    Entries
-      Purchases and contributions
-      Transfers in reais and dollars
-      Income and dividends
-    Quotes
-      Commercial dollar
-      Bitcoin
-      Every 30 seconds
-    Data
-      Local SQLite
-      Spreadsheet import
-      Source values preserved
-```
+<p align="center">
+  <img src="docs/img/mm_README_1.svg" alt="Diagram 1"/>
+</p>
 
 ### 🎯 Goals
 
@@ -113,7 +92,17 @@ mindmap
 | 💱 | Handle dollar-denominated assets without losing the consolidated view in reais. |
 | 📉 | Move away from a formula-heavy spreadsheet without losing its history. |
 
+<img width="100%" src="docs/img/pf_en_sec_2.svg" alt=""/>
+
 ## 📊 In numbers
+
+<table>
+<tr><td width="33%"><img src="docs/img/pf_en_card_1.svg" alt="~1,100 lines"/></td><td width="33%"><img src="docs/img/pf_en_card_2.svg" alt="7 tabs"/></td><td width="33%"><img src="docs/img/pf_en_card_3.svg" alt="9 tables"/></td></tr>
+<tr><td width="33%"><img src="docs/img/pf_en_card_4.svg" alt="4 chart types"/></td><td width="33%"><img src="docs/img/pf_en_card_5.svg" alt="30 seconds"/></td><td width="33%"><img src="docs/img/pf_en_card_6.svg" alt="6 screens"/></td></tr>
+</table>
+
+<details>
+<summary><b>📋 See all numbers with explanations</b></summary>
 
 | | Number | What it means |
 |---|---|---|
@@ -124,29 +113,62 @@ mindmap
 | ⏱️ | **30 seconds** | Interval for the automatic dollar and Bitcoin lookup. |
 | 📸 | **6 screens** documented | All with fictitious data. |
 
+</details>
+
+<img width="100%" src="docs/img/pf_en_sec_3.svg" alt=""/>
+
 ## 📸 Screens
 
 The balances, sample assets, entries and quotes in the screenshots are fictitious.
 
 <p align="center">
-  <img src="docs/imagens/geral.png" alt="Profits overview dashboard" width="90%"/><br/>
-  <i>Overview · Consolidated view: net worth, current × target allocation and targets per class</i>
+  <img width="100%" src="docs/img/pf_en_tela_1.svg" alt="Profits overview dashboard"/><br/>
+  <img width="100%" src="docs/imagens/geral.png" alt="Profits overview dashboard"/><br/>
+  <sub><i>Overview · Consolidated view: net worth, current × target allocation and targets per class</i></sub>
 </p>
 
 <p align="center">
-  <img src="docs/imagens/mensal.png" alt="Monthly closings and charts" width="90%"/><br/>
-  <i>Monthly · Closings and four evolution charts</i>
+  <img width="100%" src="docs/img/pf_en_tela_2.svg" alt="Monthly closings and charts"/><br/>
+  <img width="100%" src="docs/imagens/mensal.png" alt="Monthly closings and charts"/><br/>
+  <sub><i>Monthly · Closings and four evolution charts</i></sub>
 </p>
 
+<p align="center">
+  <img width="100%" src="docs/img/pf_en_tela_3.svg" alt="REIT targets and positions"/><br/>
+  <img width="100%" src="docs/imagens/fiis.png" alt="REIT targets and positions"/><br/>
+  <sub><i>Asset cards with average price and return</i></sub>
+</p>
+
+<p align="center">
+  <img width="100%" src="docs/img/pf_en_tela_4.svg" alt="Monthly REIT charts"/><br/>
+  <img width="100%" src="docs/imagens/fiis-historico.png" alt="Monthly REIT charts"/><br/>
+  <sub><i>Bars for each month's return and contribution</i></sub>
+</p>
+
+<p align="center">
+  <img width="100%" src="docs/img/pf_en_tela_5.svg" alt="Dollar quote in the ETFs tab"/><br/>
+  <img width="100%" src="docs/imagens/etfs.png" alt="Dollar quote in the ETFs tab"/><br/>
+  <sub><i>Commercial dollar fetched automatically, with the source time</i></sub>
+</p>
+
+<details>
+<summary><b>🖼️ 1 more screens in large size</b></summary>
+
+<p align="center">
+  <img width="100%" src="docs/img/pf_en_tela_6.svg" alt="Bitcoin quote in the Crypto tab"/><br/>
+  <img width="100%" src="docs/imagens/cripto.png" alt="Bitcoin quote in the Crypto tab"/><br/>
+  <sub><i>Bitcoin in reais, updated every 30 seconds</i></sub>
+</p>
+
+</details>
+
+  
+
 | REITs · Current and target allocation | REITs · Contribution and return |
-|---|---|
-| ![REIT targets and positions](docs/imagens/fiis.png) | ![Monthly REIT charts](docs/imagens/fiis-historico.png) |
-| *Asset cards with average price and return* | *Bars for each month's return and contribution* |
 
 | ETFs · Dollar panel | Crypto · Bitcoin panel |
-|---|---|
-| ![Dollar quote in the ETFs tab](docs/imagens/etfs.png) | ![Bitcoin quote in the Crypto tab](docs/imagens/cripto.png) |
-| *Commercial dollar fetched automatically, with the source time* | *Bitcoin in reais, updated every 30 seconds* |
+
+<img width="100%" src="docs/img/pf_en_sec_4.svg" alt=""/>
 
 ## ✨ Features
 
@@ -177,83 +199,39 @@ The balances, sample assets, entries and quotes in the screenshots are fictitiou
 
 </details>
 
+<img width="100%" src="docs/img/pf_en_sec_5.svg" alt=""/>
+
 ## 🧠 How the calculations work
 
 Each class's net worth is calculated in real time from the entries; the monthly closing only saves the month's
 snapshot when all the information is complete.
 
-```mermaid
-flowchart LR
-    C["🛒 Purchases<br/>quantity × price"] --> P["📦 Position per asset"]
-    Q["💲 Entered quote"] --> P
-    P --> V["💼 Class net worth"]
-    RF["🏦 Fixed income balance<br/>(entered)"] --> V
-    R["💱 Dollar transfers<br/>− dollar purchases"] -->|"× exchange rate"| V
-    V --> G["📊 Overview<br/>net worth, appreciation, allocation"]
-    A["➕ Contributions"] --> G
-    D["💰 Dividends"] --> G
-    classDef ambar fill:#f4c884,stroke:#9c651d,color:#422908
-    classDef lavanda fill:#ddd5fc,stroke:#7970ad,color:#322958
-    classDef jade fill:#bfe8d8,stroke:#4d8e7a,color:#1d4439
-    class G ambar
-    class C,P,Q,A,D lavanda
-    class RF,R,V jade
-```
+<p align="center">
+  <img src="docs/img/mm_README_2.svg" alt="Diagram 2"/>
+</p>
 
-```mermaid
-flowchart TD
-    F(["Close current month"]) --> M{"Month after the<br/>last closing?"}
-    M -- no --> X1["⚠️ Choose a later month"]
-    M -- yes --> L{"Any entry<br/>after the month?"}
-    L -- yes --> X2["⚠️ Later entries"]
-    L -- no --> P{"Balance, exchange rate and<br/>quotes complete?"}
-    P -- no --> X3["⚠️ Fill in the pending items"]
-    P -- yes --> S["✅ Saves the month's totals<br/>overall and per class"]
-    classDef ok fill:#bfe8d8,stroke:#4d8e7a,color:#1d4439
-    classDef aviso fill:#f4c884,stroke:#9c651d,color:#422908
-    class S ok
-    class X1,X2,X3 aviso
-```
+<p align="center">
+  <img src="docs/img/mm_README_3.svg" alt="Diagram 3"/>
+</p>
 
 > [!NOTE]
 > While a quote or the fixed income balance is missing, the Overview flags which classes are pending and the
 > allocation uses only the classes with a known balance.
 
+<img width="100%" src="docs/img/pf_en_sec_6.svg" alt=""/>
+
 ## 🧩 Architecture
 
-```mermaid
-flowchart TB
-    Profits(["Profits"])
-    Profits --- Geral(["Overview · Net worth and targets"])
-    Profits --- Mensal(["Monthly · Closings and evolution"])
-    Profits --- Classes(["Portfolio · Fixed income, REITs, stocks, crypto and ETFs"])
-    Profits --- Mercado(["Quotes · Dollar and Bitcoin"])
-    Classes --- Operacoes(["Purchases, contributions, transfers and dividends"])
-    Classes --- Dados(["SQLite · Local portfolio"])
-    Mensal --- Dados
-    Planilha(["Spreadsheet · Import through the source code"]) -.-> Dados
-    classDef ambar fill:#f4c884,stroke:#9c651d,color:#422908
-    classDef azul fill:#bee4f5,stroke:#4885a2,color:#163b51
-    classDef lavanda fill:#ddd5fc,stroke:#7970ad,color:#322958
-    classDef jade fill:#bfe8d8,stroke:#4d8e7a,color:#1d4439
-    classDef coral fill:#f6cdc5,stroke:#ac6863,color:#592c29
-    class Profits,Geral ambar
-    class Mensal,Planilha azul
-    class Classes,Operacoes lavanda
-    class Mercado jade
-    class Dados coral
-```
+<p align="center">
+  <img src="docs/img/mm_README_4.svg" alt="Diagram 4"/>
+</p>
 
 <details>
 <summary><b>🧱 Layers</b></summary>
 
-```mermaid
-flowchart LR
-    UI["🖥️ Interface<br/>app.py<br/>tabs, cards, forms, charts"] --> REG["⚙️ Portfolio<br/>carteira.py<br/>positions, totals, closing, import"]
-    REG --> DB[("🗄️ SQLite<br/>on the user's computer")]
-    UI -. "every 30 s" .-> API["🌐 AwesomeAPI<br/>USD/BRL and BTC/BRL"]
-    XLS["📊 Original spreadsheet<br/>(read only)"] -.-> REG
-```
+<p align="center">
+  <img src="docs/img/mm_README_5.svg" alt="Diagram 5"/>
+</p>
 
 The spreadsheet and the database stay only on the user's computer and never go into the repository.
 
@@ -271,6 +249,8 @@ The spreadsheet and the database stay only on the user's computer and never go i
 | Git and GitHub | Project history and pull requests. |
 | Codex (OpenAI) | AI used as a development tool, with the rules defined manually. |
 
+<img width="100%" src="docs/img/pf_en_sec_7.svg" alt=""/>
+
 ## 🗃️ Data model
 
 | Record | Information stored |
@@ -286,66 +266,17 @@ The spreadsheet and the database stay only on the user's computer and never go i
 <details>
 <summary><b>🗄️ Table diagram</b></summary>
 
-```mermaid
-erDiagram
-    COMPRAS {
-        text classe
-        text dia
-        text ativo
-        real quantidade
-        real preco
-        real custo
-        real cotacao_registrada
-    }
-    COTACOES {
-        text classe PK
-        text ativo PK
-        real preco
-    }
-    APORTES {
-        text classe
-        text dia
-        real reais
-        real dolares
-    }
-    PROVENTOS {
-        text classe
-        text dia
-        text ativo
-        real valor
-    }
-    PARAMETROS {
-        text nome PK
-        real valor
-    }
-    MENSAL {
-        text mes PK
-        real aporte_total
-        real patrimonio
-        real ganho_mes
-        real provento_total
-    }
-    MENSAL_CLASSE {
-        text classe PK
-        text mes PK
-        real patrimonio
-        real ganho_total
-    }
-    ORIGEM_PLANILHA {
-        text aba PK
-        text celula PK
-        text valor
-    }
-    COMPRAS }o--|| COTACOES : "class + asset"
-    PROVENTOS }o--o| COTACOES : "class + asset"
-    MENSAL ||--o{ MENSAL_CLASSE : "month"
-```
+<p align="center">
+  <img src="docs/img/mm_README_6.svg" alt="Diagram 6"/>
+</p>
 
 Table and column names are in Portuguese: `COMPRAS` (purchases), `COTACOES` (quotes), `APORTES` (contributions),
 `PROVENTOS` (dividends), `PARAMETROS` (parameters), `MENSAL` (monthly closing) and `ORIGEM_PLANILHA` (spreadsheet
 source). Targets, the exchange rate and the fixed income balance are stored in `PARAMETROS` (name → value).
 
 </details>
+
+<img width="100%" src="docs/img/pf_en_sec_8.svg" alt=""/>
 
 ## 🛠️ How it was built
 
@@ -378,6 +309,8 @@ source). Targets, the exchange rate and the fixed income balance are stored in `
 
 </details>
 
+<img width="100%" src="docs/img/pf_en_sec_9.svg" alt=""/>
+
 ## 📁 Repository structure
 
 ```text
@@ -406,6 +339,8 @@ The spreadsheet and the portfolio database stay on the user's computer and are i
 
 </details>
 
+<img width="100%" src="docs/img/pf_en_sec_10.svg" alt=""/>
+
 ## 🏅 Skills demonstrated
 
 | | Skill |
@@ -427,4 +362,8 @@ The spreadsheet and the portfolio database stay on the user's computer and are i
 
 <p align="center">
   🌐 <a href="README.pt-BR.md">Ler esta página em português</a>
+</p>
+
+<p align="center">
+  <img width="100%" src="docs/img/pf_rodape.svg" alt=""/>
 </p>
